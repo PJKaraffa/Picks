@@ -826,7 +826,7 @@ const supabaseClient = window.supabase.createClient(
 
 const APP_SETTINGS = Object.freeze({
   season: 2026,
-  weekNumber: 13,
+  weekNumber: 14,
   tableName: "weekly_picks",
   resultsTableName: "weekly_results",
   profilesTableName: "profiles",
@@ -834,22 +834,22 @@ const APP_SETTINGS = Object.freeze({
 });
 
 const GAMES = Object.freeze([
-  { id: 1, away: "Kansas City", home: "Rams" },
-  { id: 2, away: "Detroit", home: "Atlanta" },
-  { id: 3, away: "Jacksonville", home: "Chicago" },
-  { id: 4, away: "Cincinnati", home: "Cleveland" },
-  { id: 5, away: "Washington", home: "Tennessee" },
-  { id: 6, away: "Green Bay", home: "New Orleans" },
-  { id: 7, away: "San Francisco", home: "Giants" },
-  { id: 8, away: "Chargers", home: "Tampa Bay" },
-  { id: 9, away: "Miami", home: "Denver" },
-  { id: 10, away: "Philadelphia", home: "Arizona" },
-  { id: 11, away: "Carolina", home: "Minnesota" },
-  { id: 12, away: "Buffalo", home: "New England" },
-  { id: 13, away: "Houston", home: "Pittsburgh" },
-  { id: 14, away: "Dallas", home: "Seattle" },
+  { id: 1, away: "Minnesota", home: "New England" },
+  { id: 2, away: "Kansas City", home: "Cincinnati" },
+  { id: 3, away: "Atlanta", home: "Cleveland" },
+  { id: 4, away: "Tennessee", home: "Detroit" },
+  { id: 5, away: "Chicago", home: "Miami" },
+  { id: 6, away: "Denver", home: "Jets" },
+  { id: 7, away: "Indianapolis", home: "Philadelphia" },
+  { id: 8, away: "Houston", home: "Washington" },
+  { id: 9, away: "New Orleans", home: "Carolina" },
+  { id: 10, away: "Tampa Bay", home: "Baltimore" },
+  { id: 11, away: "Chargers", home: "Las Vegas" },
+  { id: 12, away: "Rams", home: "San Francisco" },
+  { id: 13, away: "Giants", home: "Seattle" },
+  { id: 14, away: "Buffalo", home: "Green Bay" },
+  { id: 15, away: "Pittsburgh", home: "Jacksonville" },
 ]);
-
     
 function getElement(id) {
   const element = document.getElementById(id);
