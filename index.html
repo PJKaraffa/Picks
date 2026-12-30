@@ -825,7 +825,8 @@ const supabaseClient = window.supabase.createClient(
 
 
 const APP_SETTINGS = Object.freeze({
-  season: 2027,
+  // Use the NFL season's start year, including for games played in January.
+  season: 2026,
   weekNumber: 17,
   tableName: "weekly_picks",
   resultsTableName: "weekly_results",
