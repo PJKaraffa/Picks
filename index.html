@@ -826,7 +826,7 @@ const supabaseClient = window.supabase.createClient(
 
 const APP_SETTINGS = Object.freeze({
   season: 2026,
-  weekNumber: 16,
+  weekNumber: 17,
   tableName: "weekly_picks",
   resultsTableName: "weekly_results",
   profilesTableName: "profiles",
@@ -834,24 +834,23 @@ const APP_SETTINGS = Object.freeze({
 });
 
 const GAMES = Object.freeze([
-  { id: 1, away: "Houston", home: "Philadelphia" },
-  { id: 2, away: "Green Bay", home: "Chicago" },
-  { id: 3, away: "Buffalo", home: "Denver" },
-  { id: 4, away: "Rams", home: "Seattle" },
-  { id: 5, away: "Cincinnati", home: "Indianapolis" },
-  { id: 6, away: "Washington", home: "Minnesota" },
-  { id: 7, away: "Tampa Bay", home: "Atlanta" },
-  { id: 8, away: "Chargers", home: "Miami" },
-  { id: 9, away: "Arizona", home: "New Orleans" },
-  { id: 10, away: "New England", home: "Jets" },
-  { id: 11, away: "Carolina", home: "Pittsburgh" },
-  { id: 12, away: "Cleveland", home: "Baltimore" },
-  { id: 13, away: "Tennessee", home: "Las Vegas" },
-  { id: 14, away: "San Francisco", home: "Kansas City" },
-  { id: 15, away: "Jacksonville", home: "Dallas" },
-  { id: 16, away: "Giants", home: "Detroit" },
-]);
-    
+  { id: 1, away: "Baltimore", home: "Cincinnati" },
+  { id: 2, away: "Washington", home: "Jacksonville" },
+  { id: 3, away: "Kansas City", home: "Chargers" },
+  { id: 4, away: "New Orleans", home: "Atlanta" },
+  { id: 5, away: "Indianapolis", home: "Cleveland" },
+  { id: 6, away: "Giants", home: "Dallas" },
+  { id: 7, away: "Pittsburgh", home: "Tennessee" },
+  { id: 8, away: "Buffalo", home: "Miami" },
+  { id: 9, away: "Minnesota", home: "Jets" },
+  { id: 10, away: "Rams", home: "Tampa Bay" },
+  { id: 11, away: "Seattle", home: "Carolina" },
+  { id: 12, away: "Las Vegas", home: "Arizona" },
+  { id: 13, away: "Detroit", home: "Chicago" },
+  { id: 14, away: "Philadelphia", home: "San Francisco" },
+  { id: 15, away: "Denver", home: "New England" },
+  { id: 16, away: "Houston", home: "Green Bay" },
+]);    
 function getElement(id) {
   const element = document.getElementById(id);
 
